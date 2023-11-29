@@ -2,11 +2,6 @@
 
 Get your spotify client id and secret key by apllying for spotify developer in this link **https://developer.spotify.com/**
 
-The playlist id is the id present in the URL of the spotify playlist 
-for example take this URL https://open.spotify.com/playlist/7xmpNYZ15D6b43BHzYQCLt?si=fb02f907c40a49dd
-
-**7xmpNYZ15D6b43BHzYQCLt**   this is the ID  
-
 ### ## Pre-installs
 * pip install spotipy --upgrade
 * pip install youtube-search-python
